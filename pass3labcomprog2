@@ -1,0 +1,12 @@
+while True:
+    password = input("Enter your password: ")
+
+    has_letter = any(ch.isalpha() for ch in password)
+    has_number = any(ch.isdigit() for ch in password)
+    is_long_enough = len(password) >= 8
+
+    if has_letter and has_number and is_long_enough:
+        print("Password accepted.")
+        break
+    else:
+        print("Invalid password. Try again.")
